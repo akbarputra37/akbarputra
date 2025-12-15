@@ -1,0 +1,66 @@
+{
+  "@context": "http://schema.org",
+  "@type": "WebSite",
+  "name": "Wildan Akbar Putra Nugraha",
+  "url": "https://www.wildanakpn.vercel.app",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wildanakpn.vercel.app/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+
+
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "url": "https://www.wildanakpn.vercel.app",
+  "name": "Wildan Akbar Putra Nugraha | Brand & Web Design - UI UX Designer, Tech Design Consultant",
+  "description": "Wildan Akbar Putra Nugraha | Brand & Web Design - UI UX Designer, Tech Design Consultant",
+  "author": {
+    "@type": "Person",
+    "name": "Wildan Akbar Putra Nugraha"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Wildan Akbar Putra Nugraha",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.wildanakpn.vercel.app/assets/img/wildan.png"
+    }
+  },
+  "image": "https://www.wildanakpn.vercel.app/assets/img/wildan.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.wildanakpn.vercel.app/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction
+  }
+} ,
+    "target": "https://www.wildanakpn.vercel.app/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "url": "https://www.wildanakpn.vercel.app",
+  "name": "Wildan Akbar Putra Nugraha | Brand & Web Design - UI UX Designer, Tech Design Consultant",
+  "description": "Wildan Akbar Putra Nugraha | Brand & Web Design - UI UX Designer, Tech Design Consultant",
+  "author": {
+    "@type": "Person",
+    "name": "Wildan Akbar Putra Nugraha"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Wildan Akbar Putra Nugraha",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://imagecdn.app/v2/image/https%3A%2F%2Fraw.githubusercontent.com%2Fakbadata%2FAkbarPutraUIUXWebsite%2Frefs%2Fheads%2Fmain%2FAkbar%2520Putra%2520UI%2520UX%2520Website%2F1logo%2Flogoatas.png?w=256&h=256&auto=compress&fit=crop&mask=ellipse&q=80"
+    }
+  },
+  "image": "https://imagecdn.app/v2/image/https%3A%2F%2Fraw.githubusercontent.com%2Fakbadata%2FAkbarPutraUIUXWebsite%2Frefs%2Fheads%2Fmain%2FAkbar%2520Putra%2520UI%2520UX%2520Website%2F1logo%2Flogoatas.png?w=256&h=256&auto=compress&fit=crop&mask=ellipse&q=80",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.wildanakpn.vercel.app/"
+    }
